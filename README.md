@@ -79,6 +79,7 @@ An MST always contains exactly **V − 1 edges**, where V is the number of verti
   ]
 }
 
+```
 ### 3.3 Output Format (JSON)
 
 ```json
@@ -202,18 +203,21 @@ Automated tests were implemented to validate both algorithms:
 ## 8. How to Run
 
 ### 8.1 Requirements
-- **Java 17+**  
-- **Maven 3.6+**  
+- **Java 17+**
+- **Maven 3.6+**
+
+---
 
 ### 8.2 Build
+[![Build with Maven](https://img.shields.io/badge/Build-Maven-blue?logo=apache-maven)](https://maven.apache.org/)
 ```bash
-
 mvn clean install
 
 ### 8.3 Run
 
 ```bash
-mvn exec:java -Dexec.mainClass="com.mst.Main"
+mvn exec:java -Dexec.mainClass="com.mst.Main" -Dexec.args="output.json summary.csv src/main/resources/assign_3_input_small.json src/main/resources/assign_3_input_medium.json src/main/resources/assign_3_input_large_1.json src/main/resources/assign_3_input_large_2.json src/main/resources/assign_3_input_extra_large.json"
+
 
 ```
 ### 8.4 Input / Output
