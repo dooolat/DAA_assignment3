@@ -52,7 +52,7 @@ public class MSTAlgorithms {
         return out;
     }
 
-    // Write JSON + CSV
+    // Writing JSON + CSV
     public static void writeOutput(OutputEnvelope out, Path jsonOut, Path csvOut) throws IOException{
         ObjectMapper om = new ObjectMapper();
         om.writerWithDefaultPrettyPrinter().writeValue(jsonOut.toFile(), out);
